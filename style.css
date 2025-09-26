@@ -1,0 +1,52 @@
+@font-face { 
+
+    font-family: 'Heart Breaking Bad';
+    src: url('Heart Breaking Bad.ttf') format('truetype');
+
+    font-family: 'Cooper';
+    src: url('Cooper-Regular.ttf') format('truetype');
+}
+	
+body {
+	background-color: #EBFBF4;
+}
+
+header{
+	text-align: center;
+}
+
+main{
+  margin-top: 50px;
+}
+
+footer{
+	
+}
+
+section{
+    margin: 160px 200px; background: background-color: #11563A; border-radius: 15px;
+}
+	
+.logo{
+	display: block; margin-left: auto; margin-right: auto;
+	}
+	
+.center-nav{
+	display: block; margin-left: auto; margin-right: auto; margin-top: 30px;  font-size: 24px; font-weight: bold;	
+	}
+	
+.nav-a{
+	text-decoration: none; color: green; margin-right: 5px; margin-left: 5px;
+	}
+
+.block{
+	width: 1890px; padding-top: 50px; padding-top: 50px; background-color: #11563A; border-radius: 10px;
+	}
+	
+.serial-main-img{
+	width: 100%; border-radius: 15px;
+	}
+
+.information{
+	margin-top: 30px; overflow: hidden; text-align: center; margin-left: 100px;
+}
