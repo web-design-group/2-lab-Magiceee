@@ -1,52 +1,118 @@
-@font-face { 
-
-    font-family: 'Heart Breaking Bad';
-    src: url('Heart Breaking Bad.ttf') format('truetype');
-
-    font-family: 'Cooper';
-    src: url('Cooper-Regular.ttf') format('truetype');
+@font-face {
+  font-family: 'Heart Breaking Bad';
+  src: url('Heart Breaking Bad.ttf') format('truetype');
+  font-family: 'Cooper';
+  src: url('Cooper-Regular.ttf') format('truetype');
 }
-	
-body {
-	background-color: #EBFBF4;
+.first-letter {
+  font-family: "Heart Breaking Bad", serif;
+  font-size: 200%;
+  display: inline-block;
+  vertical-align: -0.2em;
+}
+h1{
+	font-family: "Cooper", serif;
+  	font-size: 72px;	
+	color: #ECF1E9
+}
+h2 {
+  font-family: "Cooper", serif;
+  font-size: 38px;
+color: #ECF1E9
+}
+p {
+  font-family: "Cooper", serif;
+  font-size: 22px;
+	 color: #ECF1E9
 }
 
-header{
-	text-align: center;
+header {
+  text-align: center;
 }
-
-main{
+main {
   margin-top: 50px;
 }
-
-footer{
-	
+footer {}
+.logo {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
-
-section{
-    margin: 160px 200px; background: background-color: #11563A; border-radius: 15px;
+.nav-a {
+transition: transform 0.3s ease;
+transform: scale(1.2);
+  text-decoration: none;
+  color: green;
+  margin-right: 5px;
+  margin-left: 5px;
 }
-	
-.logo{
-	display: block; margin-left: auto; margin-right: auto;
-	}
-	
-.center-nav{
-	display: block; margin-left: auto; margin-right: auto; margin-top: 30px;  font-size: 24px; font-weight: bold;	
-	}
-	
-.nav-a{
-	text-decoration: none; color: green; margin-right: 5px; margin-left: 5px;
-	}
-
-.block{
-	width: 1890px; padding-top: 50px; padding-top: 50px; background-color: #11563A; border-radius: 10px;
-	}
-	
-.serial-main-img{
-	width: 100%; border-radius: 15px;
-	}
-
-.information{
-	margin-top: 30px; overflow: hidden; text-align: center; margin-left: 100px;
+.container {
+  width: 70%;
+  padding-top: 50px;
+  background-color: #026F36;
+  border-radius: 50px;
+  overflow: hidden;
+  margin: 64px auto;
+  padding: 30px;
+}
+.container-director{
+  width: 70%;
+  padding-top: 50px;
+  background-color: #082704;
+  border-radius: 50px;
+  overflow: hidden;
+  margin: 64px auto;
+  padding: 30px;
+}
+.container-text{
+  width: 50%;
+  padding-top: 50px;
+  background-color: #026F36;
+  border-radius: 50px;
+  overflow: hidden;
+  margin: 64px auto;
+  padding: 30px;
+}
+.serial-main-img {
+  width: 400px;
+  border-radius: 30px;
+  float: left;
+}
+.director-photo{
+  width: 400px;
+  border-radius: 30px;
+  float: right;
+}
+.information {
+  overflow: hidden;
+  width: 57%;
+  margin: 50px auto;
+  text-align: left;
+	color: #ECF1E9
+}
+.director-information {
+  overflow: hidden;
+  width: 57%;
+  margin: 50px auto;
+  text-align: right;
+	color: #ECF1E9
+}
+.gallery {
+	width: 85%;
+  padding-top: 50px;
+ 
+  border-radius: 50px;
+  overflow: hidden;
+  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 0 auto;
+}
+.photo {
+	width: 100%;
+	margin: 10px auto
+}
+ #idselector{
+ 	text-align: center;
 }
